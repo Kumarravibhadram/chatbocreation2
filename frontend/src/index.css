@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Global Reset & CSS Theme Variables ─────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Dark theme (default) */
+  --bg-primary:     #0f0f13;
+  --bg-secondary:   #16161e;
+  --bg-tertiary:    #1e1e2a;
+  --bg-hover:       #252535;
+  --bg-input:       #1a1a25;
+  --border:         #2a2a3a;
+  --accent:         #7c6af7;
+  --accent-glow:    rgba(124, 106, 247, 0.22);
+  --accent-hover:   #9d8ff9;
+  --user-bubble-s:  #7c6af7;
+  --user-bubble-e:  #5b4fd4;
+  --ai-bubble:      #1e1e2a;
+  --text-primary:   #e8e8f0;
+  --text-secondary: #8888aa;
+  --text-muted:     #555570;
+  --scrollbar:      #2a2a3a;
+  --danger:         #f87171;
+  --radius:         14px;
+  --radius-sm:      8px;
+  --shadow:         0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme='light'] {
+  --bg-primary:     #f5f5fa;
+  --bg-secondary:   #ffffff;
+  --bg-tertiary:    #ebebf5;
+  --bg-hover:       #ddddf0;
+  --bg-input:       #ffffff;
+  --border:         #d4d4e8;
+  --accent:         #6c5ce7;
+  --accent-glow:    rgba(108, 92, 231, 0.15);
+  --accent-hover:   #5a4bcf;
+  --user-bubble-s:  #6c5ce7;
+  --user-bubble-e:  #4d40d4;
+  --ai-bubble:      #ffffff;
+  --text-primary:   #1a1a2e;
+  --text-secondary: #555570;
+  --text-muted:     #9999aa;
+  --scrollbar:      #c8c8e0;
+  --danger:         #e55353;
+  --shadow:         0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar         { width: 5px; height: 5px; }
+::-webkit-scrollbar-track   { background: transparent; }
+::-webkit-scrollbar-thumb   { background: var(--scrollbar); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+
